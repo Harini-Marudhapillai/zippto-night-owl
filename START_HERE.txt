@@ -1,0 +1,10 @@
+ZIPPTO NIGHT OWL - WINDOWS + VS CODE
+
+1. Install Python 3.12 (64-bit) from python.org.
+2. Right-click the ZIP > Extract All.
+3. In VS Code: File > Open Folder > the folder that contains run.bat.
+4. Terminal > New Terminal, then type:   .\run.bat
+   The first run needs internet and takes a few minutes. Later runs are faster.
+5. Open http://localhost:8501   (Ctrl+C in the terminal stops it.)
+
+data.zip is your dataset. Do not upload it to a public repository.

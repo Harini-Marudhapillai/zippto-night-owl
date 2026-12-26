@@ -1,0 +1,20 @@
+issue,rows_before,rows_affected,action,rows_after
+UTC timestamps,340249,102224,Converted to IST (+05:30),340249
+Already-IST timestamps,340249,238025,Kept unchanged,340249
+City spelling variants,340249,102359,Mapped to 4 canonical names,340249
+Invalid timestamps,340249,0,Removed,340249
+Invalid money or unknown city,340249,0,Removed,340249
+Missing delivery minutes (cancelled/refund rows),340249,18921,Expected for these statuses; retained,340249
+Discount larger than GMV,340249,171,Flagged only; no correction rule exists,340249
+Exact duplicate rows,340249,1133,Kept first copy,339116
+Same order ID with conflicting business values,339116,0,Checked; none may be silently dropped,339116
+Cross-system duplicate order IDs,339116,2569,Same order after IST/city fix; kept app row,336547
+Test orders,336547,900,Excluded,335647
+Refund rows (negative),335647,10005,"Moved to refunds, linked via ID without '-R'",325642
+Cancelled / non-delivered,325642,8661,Excluded,316981
+"Unknown customer, store or rider",316981,0,Excluded,316981
+Order city differs from store city,316981,0,Flagged only,316981
+Delivered orders missing delivery minutes,316981,0,Would count as not on time,316981
+Refunds without an eligible order,10005,0,Excluded,10005
+Refund larger than order GMV,316981,0,Flagged only,316981
+Invalid experiment assignments,42000,0,Excluded,42000
